@@ -1,1 +1,1 @@
-Please refer to: https://hackaday.io/contest/18215-the-1kb-challenge
+Please refer to https://hackaday.io/project/18615-battery-destroyer for details
